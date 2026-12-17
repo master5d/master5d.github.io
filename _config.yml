@@ -1,2 +1,5 @@
 title: Alexander (Sasha) Mamaev
 description: Building pitch · Autonomous Vehicle Operations · Operator Training
+exclude:
+  - docs/PRD.md
+  - BACKLOG.md
